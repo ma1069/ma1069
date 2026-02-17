@@ -29,7 +29,7 @@ I'm a pragmatic technologist who loves using the right tool for the job. My jour
 
 **Infrastructure & DevOps:** ![AWS CDK](https://img.shields.io/badge/AWS_CDK-FF9900?style=flat-square&logo=amazonaws&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-**AI & Development Tools:** ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) [Cursor-Dependent]
+**AI & Development Tools:** ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) 
 
 ### **🚀 Actively Learning & Exploring**
 - **Rust:** For memory-safe systems programming and performance-critical services.
